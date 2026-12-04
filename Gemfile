@@ -9,7 +9,7 @@ group :development, :test do
   gem "rspec", "~> 3.12"
   gem "rubocop", "~> 1.50", require: false
   gem "simplecov", "~> 0.22", require: false
-  gem "webmock", "~> 3.18"
+  gem "webmock", "~> 4.0"
   gem "yard", "~> 0.9", require: false
 end
 
